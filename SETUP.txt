@@ -1,0 +1,16 @@
+SETUP (cPanel hosting with PHP 7.4 or newer)
+
+1. Upload index.html, contact.php and config.sample.php to public_html or a new
+   subdomain folder. Do not overwrite another website's files.
+2. Rename config.sample.php to config.php.
+3. Gmail: turn on 2-Step Verification in your Google Account, create an App
+   Password, and paste it into 'password' in config.php.
+   cPanel email instead: set host to ssl://mail.yourdomain.com, and use that
+   mailbox's full address and password.
+4. Open your site with https://, send a test message, and check Inbox and Spam.
+
+If sending fails, check the PHP error log (cPanel > Errors, or the error_log
+file in the folder) for lines starting "Portfolio contact form".
+Some hosts block outgoing port 465 to Gmail. In that case use a cPanel mailbox
+or ask the host to allow it.
+Never put config.php on GitHub or send it to anyone.
