@@ -1,141 +1,933 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Nagalakshmi Pulusu, WordPress and Junior Web Developer in Hyderabad.">
-<title>Nagalakshmi Pulusu Portfolio</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@400;500;600&display=swap">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of a Web Developer specializing in WordPress, PHP and frontend development.">
+<title>My Portfolio | Web Developer</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
 <style>
-:root{--bg:#f7f8fa;--card:#ffffff;--fg:#0c1117;--muted:#5a6472;--line:#e3e7ed;--accent:#0b6e5f;--on:#fff;--g1:#0b7a69;--g2:#2563c9;--glow:rgba(32,190,160,.22);--glass:rgba(255,255,255,.72);--shadow:0 24px 50px -32px rgba(15,35,60,.35);--d:'Plus Jakarta Sans',system-ui,sans-serif}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#07090d;--card:#10141b;--fg:#f1f4f8;--muted:#9aa5b5;--line:#232a36;--accent:#4be3c1;--on:#03211a;--g1:#4be3c1;--g2:#7cb4ff;--glow:rgba(75,227,193,.17);--glass:rgba(16,20,27,.72);--shadow:none;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#07090d;--card:#10141b;--fg:#f1f4f8;--muted:#9aa5b5;--line:#232a36;--accent:#4be3c1;--on:#03211a;--g1:#4be3c1;--g2:#7cb4ff;--glow:rgba(75,227,193,.17);--glass:rgba(16,20,27,.72);--shadow:none;color-scheme:dark}
-*{box-sizing:border-box} html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-.wrap{max-width:1120px;margin:auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
-a{color:var(--accent)} :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-h1,h2,h3{font-family:var(--d);margin:0;line-height:1.2;letter-spacing:-.025em;text-wrap:balance}
-.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;padding-block:14px}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:25}
-nav{display:flex;align-items:center;gap:4px;max-width:760px;margin:auto;padding:8px 8px 8px 20px;background:var(--glass);backdrop-filter:blur(16px) saturate(1.5);border:1px solid var(--line);border-radius:99px;box-shadow:var(--shadow)}
-nav strong{margin-right:auto;font:800 1.05rem var(--d)}nav a{color:var(--muted);text-decoration:none;font-weight:500;font-size:.9rem;padding:6px 13px;border-radius:99px;transition:color .2s,background-color .2s}nav a:hover{color:var(--fg)}nav a.on{color:var(--fg);background:var(--line)}
-#theme{order:3;margin-left:6px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer;font-size:1rem}
-header{position:relative;text-align:center;padding-block:clamp(44px,9vw,100px) 40px;isolation:isolate}
-header::before{content:"";pointer-events:none;position:absolute;inset:-100px 0 0;z-index:-2;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 50% 35%,#000,transparent 68%)}
-header::after{content:"";position:absolute;z-index:-1;left:15%;right:15%;top:5%;height:55%;border-radius:50%;background:var(--glow);filter:blur(80px);animation:breathe 7s ease-in-out infinite alternate}
-header>*{animation:rise .8s cubic-bezier(.2,.7,.2,1) backwards}header>:nth-child(2){animation-delay:.08s}header>:nth-child(3){animation-delay:.16s}header>:nth-child(4){animation-delay:.24s}
-.pill{display:inline-flex;align-items:center;gap:9px;margin:0 0 26px;padding:6px 16px;border:1px solid var(--line);border-radius:99px;background:var(--card);font-size:.86rem;font-weight:500}.pill::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--g1);box-shadow:0 0 0 4px var(--glow)}
-h1{font-size:clamp(2.35rem,7vw,5.1rem);font-weight:800;letter-spacing:-.045em;line-height:1.08;max-width:15ch;margin:auto}
-h1 em{font-style:normal;background:linear-gradient(100deg,var(--g1),var(--g2),var(--g1));background-size:220%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 8s linear infinite}
-.lead{max-width:58ch;margin:24px auto 0;color:var(--muted);font-size:1.12rem}
-.acts{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:32px}
-.btn{display:inline-block;padding:11px 22px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--fg);font:600 .94rem 'Inter',sans-serif;text-decoration:none;cursor:pointer;transition:translate .2s,border-color .2s,box-shadow .2s}.btn:hover{translate:0 -2px;border-color:var(--accent);box-shadow:var(--shadow)}.solid{background:var(--fg);border-color:var(--fg);color:var(--bg)}
-.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
-.glow{position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;transition:translate .3s,box-shadow .3s}
-.glow::after{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1.5px;background:radial-gradient(240px circle at var(--x,50%) var(--y,50%),var(--g1),transparent 70%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .3s;pointer-events:none}.glow:hover{translate:0 -4px;box-shadow:var(--shadow)}.glow:hover::after{opacity:1}
-.cell{padding:26px;grid-column:span 2;min-width:0}.cell h3{font-size:1.2rem;margin-bottom:8px}.cell p{margin:0;color:var(--muted);font-size:.95rem}.big{grid-column:span 4}
-pre{margin:22px 0 0;padding:18px;overflow-x:auto;border-radius:14px;background:#0c1219;color:#d7e2ee;font:.8rem/1.8 ui-monospace,Menlo,monospace}pre b{color:#4be3c1;font-weight:400}pre i{color:#8fbcff;font-style:normal}
-.checks{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:9px}.checks li{display:flex;gap:10px;font-size:.9rem;padding:9px 13px;border:1px solid var(--line);border-radius:12px}.checks li::before{content:"✓";color:var(--accent);font-weight:700}
-.num{grid-column:span 2;padding:24px 26px;color:var(--muted)}.num b{display:block;font:800 clamp(2rem,5vw,3rem)/1.2 var(--d);color:var(--fg)}
-.marquee{overflow:hidden;margin-top:42px;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}.marquee div{display:flex;width:max-content;animation:slide 32s linear infinite}.marquee span{white-space:nowrap;margin-right:14px;padding:8px 20px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--muted);font-weight:500;font-size:.9rem}
-section{padding-block:clamp(52px,8vw,92px) 0}
-.head{text-align:center;margin-bottom:34px}.head p{margin:10px auto 0;color:var(--muted);max-width:55ch}h2{font-size:clamp(1.9rem,4.6vw,3rem);font-weight:800}
-.tools{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-bottom:20px}.filters{display:flex;flex-wrap:wrap;gap:8px}.filters .btn{padding:7px 15px;font-size:.86rem}.filters [aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
-input,textarea{width:100%;padding:12px 15px;font:400 1rem 'Inter',sans-serif;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:13px;transition:border-color .2s,box-shadow .2s}input:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 0 4px var(--glow)}#search{max-width:280px;background:var(--card);border-radius:99px;padding-block:8px}
-.sites{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}.sites li{min-width:0}
-.sites a{display:flex;flex-direction:column;height:100%;padding:12px 12px 18px;text-decoration:none;color:var(--fg)}
-.url{display:block;position:relative;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;padding:30px 14px;border-radius:13px;text-align:center;font:500 .9rem ui-monospace,Menlo,monospace;color:var(--muted);background:radial-gradient(circle at 50% 120%,var(--glow),transparent 70%),var(--bg);border:1px solid var(--line)}
-.sites b{flex:1;font:700 1.04rem/1.4 var(--d);margin:16px 8px 10px}.go{margin-inline:8px;color:var(--accent);font-size:.88rem;font-weight:600}.go i{display:inline-block;font-style:normal;transition:translate .25s}.sites a:hover .go i{translate:3px -3px}
-.center{text-align:center;margin-top:26px}#none{text-align:center;color:var(--muted)}
-.job{display:grid;grid-template-columns:210px minmax(0,1fr);gap:10px 30px;padding:clamp(22px,4vw,36px);margin-bottom:16px;background:var(--card);border:1px solid var(--line);border-radius:22px}.when,.co{margin:0;color:var(--muted)}.co{font-weight:600;color:var(--accent)}.job h3{font-size:1.3rem}ul.pts{padding-left:18px}.pts{color:var(--muted)}.pts li{margin-bottom:5px}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}.skill{padding:24px;background:var(--card);border:1px solid var(--line);border-radius:22px}.skill h3{font-size:1.05rem;margin-bottom:16px}.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}.tags li{padding:4px 12px;border:1px solid var(--line);border-radius:9px;background:var(--bg);font-size:.86rem;transition:border-color .2s,color .2s}.tags li:hover{border-color:var(--accent);color:var(--accent)}
-.contact{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:34px;padding:clamp(18px,4.5vw,48px);background:radial-gradient(circle at 0 0,var(--glow),transparent 55%),var(--card);border:1px solid var(--line);border-radius:30px;box-shadow:var(--shadow)}.contact h2{font-size:clamp(1.8rem,3.6vw,2.5rem)}.contact a{overflow-wrap:anywhere}.copy{padding:2px 12px;font-size:.78rem}
-form{display:grid;grid-template-columns:1fr 1fr;gap:15px;align-content:start}label{display:grid;gap:6px;min-width:0;font-size:.88rem;font-weight:600}.full{grid-column:1/-1}form .solid{width:100%;padding-block:13px}.hp{position:absolute;left:-9999px}#status{margin:0;font-weight:600}button:disabled{opacity:.6;cursor:wait}
-footer{margin-top:60px;padding-block:26px;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem;text-align:center}
-@keyframes rise{from{opacity:0;translate:0 24px}}@keyframes shine{to{background-position:220%}}@keyframes breathe{to{scale:1.25;opacity:.65}}@keyframes slide{to{translate:-50%}}
-@media(max-width:860px){.cell,.big{grid-column:1/-1}.job,.contact{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){nav{flex-wrap:wrap;justify-content:center;border-radius:24px;padding:10px;row-gap:4px}nav strong{margin-left:6px}nav a{order:2;padding:4px 9px;font-size:.82rem}nav strong+#theme{order:0}nav::after{content:"";order:1;width:100%}.bar{position:relative;top:0}form{grid-template-columns:minmax(0,1fr)}#search{max-width:none}.bento{gap:10px}.num{padding:14px 10px;font-size:.74rem;line-height:1.35;text-align:center}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.marquee div{width:auto;flex-wrap:wrap;gap:8px 0}.marquee [aria-hidden]{display:none}}
+:root {
+  --bg: #090b14;
+  --surface: #111522;
+  --surface2: #171c2d;
+  --text: #f5f5fa;
+  --muted: #a2a8ba;
+  --pink: #ff5ca8;
+  --purple: #9b7bff;
+  --border: rgba(255,255,255,.09);
+}
+
+* { margin:0; padding:0; box-sizing:border-box; scroll-behavior:smooth; }
+
+body {
+  font-family:'DM Sans',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  overflow-x:hidden;
+}
+
+a { color:inherit; text-decoration:none; }
+button { font:inherit; }
+
+.container { width:min(1160px,90%); margin:auto; }
+
+header {
+  position:fixed;
+  top:0; left:0; width:100%;
+  z-index:1000;
+  background:rgba(9,11,20,.85);
+  backdrop-filter:blur(18px);
+  border-bottom:1px solid var(--border);
+}
+
+.nav {
+  min-height:76px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo {
+  font-family:'Space Grotesk',sans-serif;
+  font-size:25px;
+  font-weight:700;
+}
+
+.logo span { color:var(--pink); }
+
+.nav-links { display:flex; gap:30px; list-style:none; }
+
+.nav-links a {
+  color:var(--muted);
+  font-size:14px;
+  transition:.3s;
+}
+
+.nav-links a:hover { color:var(--pink); }
+
+.menu-btn {
+  display:none;
+  border:0;
+  color:white;
+  background:none;
+  font-size:24px;
+  cursor:pointer;
+}
+
+.hero {
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  position:relative;
+  overflow:hidden;
+  padding:130px 0 80px;
+}
+
+.hero::before {
+  content:"";
+  position:absolute;
+  width:550px; height:550px;
+  right:-150px; top:100px;
+  background:radial-gradient(circle,rgba(155,123,255,.19),transparent 70%);
+  pointer-events:none;
+}
+
+.hero-content { max-width:780px; position:relative; z-index:1; }
+
+.eyebrow {
+  color:var(--pink);
+  font-size:13px;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  margin-bottom:22px;
+  font-weight:700;
+}
+
+.hero h1 {
+  font-family:'Space Grotesk',sans-serif;
+  font-size:clamp(43px,7vw,82px);
+  line-height:1.08;
+  letter-spacing:-3px;
+  margin-bottom:22px;
+}
+
+.gradient {
+  background:linear-gradient(100deg,var(--pink),var(--purple));
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+
+.hero-description {
+  max-width:650px;
+  color:var(--muted);
+  font-size:17px;
+  line-height:1.9;
+  margin-bottom:30px;
+}
+
+.typing { color:var(--pink); font-weight:600; }
+
+.hero-buttons { display:flex; flex-wrap:wrap; gap:14px; }
+
+.btn {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  padding:14px 23px;
+  border-radius:8px;
+  font-weight:700;
+  font-size:14px;
+  transition:.3s;
+  cursor:pointer;
+}
+
+.btn-primary {
+  color:white;
+  background:linear-gradient(110deg,#f34e9b,#8c6cf5);
+  box-shadow:0 8px 30px rgba(243,78,155,.18);
+}
+
+.btn-outline {
+  border:1px solid var(--border);
+  color:var(--text);
+}
+
+.btn:hover { transform:translateY(-4px); }
+
+.socials { display:flex; gap:17px; margin-top:34px; }
+
+.socials a {
+  width:42px; height:42px;
+  border:1px solid var(--border);
+  border-radius:50%;
+  display:grid; place-items:center;
+  color:var(--muted);
+  transition:.3s;
+}
+
+.socials a:hover {
+  color:var(--pink);
+  border-color:var(--pink);
+  transform:translateY(-4px);
+}
+
+section { padding:100px 0; }
+
+.section-heading { margin-bottom:45px; }
+
+.section-heading .eyebrow { margin-bottom:12px; }
+
+.section-heading h2 {
+  font-family:'Space Grotesk',sans-serif;
+  font-size:clamp(32px,5vw,48px);
+}
+
+.section-heading p {
+  color:var(--muted);
+  margin-top:12px;
+  line-height:1.8;
+}
+
+.about-grid {
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:50px;
+  align-items:center;
+}
+
+.about-text p {
+  color:var(--muted);
+  line-height:1.9;
+  margin-bottom:18px;
+}
+
+.about-card {
+  background:linear-gradient(145deg,var(--surface2),var(--surface));
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:32px;
+}
+
+.about-card h3 {
+  font-family:'Space Grotesk',sans-serif;
+  font-size:23px;
+  margin-bottom:22px;
+}
+
+.info-row {
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  padding:14px 0;
+  border-bottom:1px solid var(--border);
+  font-size:14px;
+}
+
+.info-row:last-child { border-bottom:0; }
+.info-row span:first-child { color:var(--muted); }
+
+.skills-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:17px;
+}
+
+.skill {
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:13px;
+  padding:25px 18px;
+  text-align:center;
+  transition:.3s;
+}
+
+.skill:hover {
+  transform:translateY(-7px);
+  border-color:var(--pink);
+  background:var(--surface2);
+}
+
+.skill i {
+  font-size:30px;
+  color:var(--pink);
+  margin-bottom:14px;
+}
+
+.skill h3 { font-size:15px; margin-bottom:7px; }
+.skill p { color:var(--muted); font-size:12px; }
+
+.experience-card {
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:30px;
+  margin-bottom:20px;
+  transition:.3s;
+}
+
+.experience-card:hover {
+  border-color:rgba(255,92,168,.5);
+  transform:translateY(-4px);
+}
+
+.exp-top {
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+  flex-wrap:wrap;
+  margin-bottom:18px;
+}
+
+.exp-top h3 {
+  font-family:'Space Grotesk',sans-serif;
+  font-size:21px;
+}
+
+.exp-company { color:var(--pink); margin-top:7px; font-size:14px; }
+
+.exp-date {
+  color:var(--muted);
+  font-size:13px;
+  padding-top:5px;
+}
+
+.experience-card ul {
+  padding-left:20px;
+  color:var(--muted);
+  line-height:1.9;
+}
+
+.project-tools {
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-bottom:25px;
+}
+
+.filter-btn {
+  border:1px solid var(--border);
+  color:var(--muted);
+  background:var(--surface);
+  padding:9px 17px;
+  border-radius:30px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.filter-btn.active,.filter-btn:hover {
+  background:var(--pink);
+  color:#fff;
+  border-color:var(--pink);
+}
+
+.project-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.project-card {
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:15px;
+  padding:25px;
+  transition:.35s;
+  display:flex;
+  flex-direction:column;
+  min-height:220px;
+}
+
+.project-card:hover {
+  transform:translateY(-8px);
+  border-color:var(--pink);
+  box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+.project-icon {
+  width:48px; height:48px;
+  border-radius:12px;
+  display:grid; place-items:center;
+  color:var(--pink);
+  background:rgba(255,92,168,.1);
+  font-size:21px;
+  margin-bottom:20px;
+}
+
+.project-card h3 {
+  font-family:'Space Grotesk',sans-serif;
+  font-size:18px;
+  margin-bottom:10px;
+}
+
+.project-card p {
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.7;
+  margin-bottom:18px;
+  flex:1;
+}
+
+.project-link {
+  color:var(--pink);
+  font-size:13px;
+  font-weight:700;
+}
+
+.contact-grid {
+  display:grid;
+  grid-template-columns:.8fr 1.2fr;
+  gap:35px;
+}
+
+.contact-info,.contact-form {
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:30px;
+}
+
+.contact-info h3,.contact-form h3 {
+  font-family:'Space Grotesk',sans-serif;
+  font-size:22px;
+  margin-bottom:20px;
+}
+
+.contact-info p {
+  color:var(--muted);
+  line-height:1.8;
+  margin-bottom:24px;
+}
+
+.contact-item {
+  display:flex;
+  align-items:center;
+  gap:13px;
+  color:var(--muted);
+  margin:18px 0;
+  font-size:14px;
+  overflow-wrap:anywhere;
+}
+
+.contact-item i { color:var(--pink); width:20px; }
+
+.form-group { margin-bottom:17px; }
+
+.form-group input,.form-group textarea {
+  width:100%;
+  background:#0b0e19;
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:14px;
+  color:white;
+  font:inherit;
+  outline:none;
+  transition:.3s;
+}
+
+.form-group input:focus,.form-group textarea:focus {
+  border-color:var(--pink);
+}
+
+.form-group textarea { min-height:130px; resize:vertical; }
+
+footer {
+  padding:28px 0;
+  border-top:1px solid var(--border);
+  text-align:center;
+  color:var(--muted);
+  font-size:13px;
+}
+
+.reveal {
+  opacity:0;
+  transform:translateY(35px);
+  transition:opacity .7s ease,transform .7s ease;
+}
+
+.reveal.visible {
+  opacity:1;
+  transform:translateY(0);
+}
+
+@keyframes float {
+  0%,100% { transform:translateY(0); }
+  50% { transform:translateY(-12px); }
+}
+
+.hero-content { animation:float 6s ease-in-out infinite; }
+
+@media(max-width:900px) {
+  .skills-grid { grid-template-columns:repeat(3,1fr); }
+  .project-grid { grid-template-columns:repeat(2,1fr); }
+}
+
+@media(max-width:700px) {
+  .menu-btn { display:block; }
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:76px; left:0; width:100%;
+    background:#101421;
+    padding:25px 5%;
+    flex-direction:column;
+    gap:22px;
+    border-bottom:1px solid var(--border);
+  }
+  .nav-links.open { display:flex; }
+  .about-grid,.contact-grid { grid-template-columns:1fr; }
+  .skills-grid { grid-template-columns:repeat(2,1fr); }
+  .project-grid { grid-template-columns:1fr; }
+  section { padding:75px 0; }
+  .hero h1 { letter-spacing:-1.5px; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    scroll-behavior:auto !important;
+    animation:none !important;
+    transition:none !important;
+  }
+  .reveal { opacity:1; transform:none; }
+}
 </style>
 </head>
+
 <body>
-<div class="bar wrap"><nav><strong>Nagalakshmi</strong><button id="theme" type="button" aria-label="Switch light or dark theme">◐</button><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></div>
-<main class="wrap">
-<header><p class="pill">Nagalakshmi Pulusu · Hyderabad</p>
-<h1>WordPress websites, <em>from design to deployment.</em></h1>
-<p class="lead">I'm a Junior Web Developer and WordPress Developer. I design, develop, host and maintain responsive websites.</p>
-<div class="acts"><a class="btn solid" href="#work">View my work</a><a class="btn" href="#contact">Contact me</a></div></header>
-<div class="bento">
-<div class="cell big glow"><h3>Custom themes and plugins</h3><p>Theme templates, child themes, reusable layouts, hooks and shortcodes that extend what a website can do.</p>
-<pre aria-label="Example WordPress shortcode"><b>add_shortcode</b>( <i>'year'</i>, function () {
-    return date( <i>'Y'</i> );
-} );</pre></div>
-<div class="cell glow"><h3>Hosting and deployment</h3><p>From server to live site.</p><ul class="checks"><li>Domains, DNS and SSL</li><li>Migration and staging to live</li><li>Backups and restores</li></ul></div>
-<div class="cell glow"><h3>Page building</h3><p>Responsive layouts with Elementor, WPBakery and the Gutenberg editor.</p></div>
-<div class="cell glow"><h3>SEO and speed</h3><p>On-page SEO with Yoast and Google Search Console, plus caching and image optimization.</p></div>
-<div class="cell glow"><h3>Care and support</h3><p>Updates, security checks, debugging and ongoing production support.</p></div>
-<div class="num glow"><b class="count">3+</b>years of experience</div><div class="num glow"><b class="count">20+</b>WordPress websites</div><div class="num glow"><b class="count">25</b>sites linked below</div>
-</div>
-<div class="marquee"><div><span>WordPress</span><span>Elementor</span><span>WooCommerce</span><span>WPBakery</span><span>Gutenberg</span><span>JavaScript</span><span>PHP basics</span><span>Yoast SEO</span><span>cPanel</span><span>Bootstrap</span><span style="display:contents" aria-hidden="true"><span>WordPress</span><span>Elementor</span><span>WooCommerce</span><span>WPBakery</span><span>Gutenberg</span><span>JavaScript</span><span>PHP basics</span><span>Yoast SEO</span><span>cPanel</span><span>Bootstrap</span></span></div></div>
-<section id="work"><div class="head"><h2>Websites I've worked on</h2><p>Education, healthcare, IT services, consulting, hospitality and design.</p></div>
-<div class="tools"><div class="filters" role="group" aria-label="Filter websites"><button type="button" class="btn" data-f="all" aria-pressed="true">All (25)</button><button type="button" class="btn" data-f="client" aria-pressed="false">Client websites (13)</button><button type="button" class="btn" data-f="mr" aria-pressed="false">Malla Reddy (12)</button></div>
-<input id="search" type="search" placeholder="Search websites" aria-label="Search websites"></div>
-<ul class="sites"><li data-g="client"><a href="https://www.rbvrrwcp.org/" target="_blank" rel="noopener"><span class="url">rbvrrwcp.org</span><b>RBVRR Women's College</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="mr"><a href="https://mrvv.edu.in/" target="_blank" rel="noopener"><span class="url">mrvv.edu.in</span><b>Malla Reddy Vishwavidyapeeth</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="client"><a href="https://www.globalhyd.edu.in/" target="_blank" rel="noopener"><span class="url">globalhyd.edu.in</span><b>Global College Hyderabad</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="mr"><a href="https://mrims.edu.in/" target="_blank" rel="noopener"><span class="url">mrims.edu.in</span><b>Malla Reddy Institute of Medical Sciences</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="client"><a href="https://globalpharmacycollege.com/" target="_blank" rel="noopener"><span class="url">globalpharmacycollege.com</span><b>Global Pharmacy College</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="mr"><a href="https://mrmcw.edu.in/" target="_blank" rel="noopener"><span class="url">mrmcw.edu.in</span><b>Malla Reddy Medical College for Women</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="client"><a href="https://lbrdentalimplants.com/" target="_blank" rel="noopener"><span class="url">lbrdentalimplants.com</span><b>LBR Dental Implants</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="mr"><a href="https://mrids.edu.in/" target="_blank" rel="noopener"><span class="url">mrids.edu.in</span><b>Malla Reddy Institute of Dental Sciences</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="client"><a href="https://keralaayurvedacare.com/" target="_blank" rel="noopener"><span class="url">keralaayurvedacare.com</span><b>Kerala Ayurveda Care</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="mr"><a href="https://mrdcw.edu.in/" target="_blank" rel="noopener"><span class="url">mrdcw.edu.in</span><b>Malla Reddy Dental College for Women</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="client"><a href="https://kcsit.in/" target="_blank" rel="noopener"><span class="url">kcsit.in</span><b>Kasu Consulting Services</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="mr"><a href="https://mrcon.edu.in/" target="_blank" rel="noopener"><span class="url">mrcon.edu.in</span><b>Malla Reddy College of Nursing</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="client"><a href="https://trumindsclinical.com/" target="_blank" rel="noopener"><span class="url">trumindsclinical.com</span><b>Truminds Clinical</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="mr"><a href="https://mrips.edu.in/" target="_blank" rel="noopener"><span class="url">mrips.edu.in</span><b>Malla Reddy Institute of Pharmaceutical Sciences</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="client"><a href="https://logicerainc.com/" target="_blank" rel="noopener"><span class="url">logicerainc.com</span><b>Logic Era Inc</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="mr"><a href="https://mrtc.edu.in/" target="_blank" rel="noopener"><span class="url">mrtc.edu.in</span><b>Malla Reddy Technical Campus</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="client"><a href="https://www.eliteittech.inc/" target="_blank" rel="noopener"><span class="url">eliteittech.inc</span><b>Elite IT Technologies</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="mr"><a href="https://res.mrvv.edu.in/" target="_blank" rel="noopener"><span class="url">res.mrvv.edu.in</span><b>Directorate of Research</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="client"><a href="https://www.cqctek.net/" target="_blank" rel="noopener"><span class="url">cqctek.net</span><b>Conquest Consulting</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="mr"><a href="https://cds.mrvv.edu.in/" target="_blank" rel="noopener"><span class="url">cds.mrvv.edu.in</span><b>Centre for Doctoral Studies</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="client"><a href="https://atwooddsigns.com/" target="_blank" rel="noopener"><span class="url">atwooddsigns.com</span><b>Atwood Designs</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="mr"><a href="https://mallareddycru.com/" target="_blank" rel="noopener"><span class="url">mallareddycru.com</span><b>Malla Reddy CRU</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="client"><a href="https://hoteljubileeridge.com/" target="_blank" rel="noopener"><span class="url">hoteljubileeridge.com</span><b>Hotel Jubilee Ridge</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="mr"><a href="https://mrfri.com/" target="_blank" rel="noopener"><span class="url">mrfri.com</span><b>Malla Reddy Foundation for Research and Innovation</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li><li data-g="client"><a href="https://littleheartsacademy.com/" target="_blank" rel="noopener"><span class="url">littleheartsacademy.com</span><b>Little Hearts Academy</b><span class="go">Visit website <i aria-hidden="true">↗</i></span></a></li></ul><p id="none" hidden>No website matches your search.</p>
-<div class="center"><button type="button" class="btn" id="more" hidden></button></div></section>
-<section id="experience"><div class="head"><h2>Experience</h2></div><article class="job"><p class="when">Apr 2026 – Present<br>Hyderabad</p><div><h3>Junior Web Developer</h3><p class="co">Malla Reddy Vishwa Vidyapeeth</p><ul class="pts"><li>Develop and maintain the university's WordPress websites with responsive layouts and consistent branding.</li><li>Publish admissions information, notices, events, department pages and faculty details.</li><li>Build and customize themes and plugins, including templates, reusable layouts, hooks and shortcodes.</li><li>Manage hosting, DNS, SSL, email accounts, backups, restores and server migrations.</li><li>Improve search and speed with Yoast SEO, Google Search Console, caching and image optimization.</li><li>Maintain WordPress core, themes and plugins, troubleshoot issues and run security checks.</li><li>Build hospital landing pages in HTML5, CSS3, JavaScript and PHP, with SMTP enquiry forms.</li></ul></div></article><article class="job"><p class="when">Aug 2023 – Feb 2026<br>Hyderabad</p><div><h3>WordPress Developer</h3><p class="co">Bhavya Web Technologies</p><ul class="pts"><li>Designed, developed and maintained responsive WordPress websites for clients in multiple industries.</li><li>Customized themes, child themes and premium ThemeForest themes with Elementor, WPBakery and Gutenberg.</li><li>Built web pages with HTML5, CSS3 and JavaScript, and created and integrated plugins, forms and external tools.</li><li>Configured hosting, domain mapping, DNS, SSL and email, and handled migrations and staging-to-live deployments.</li><li>Handled on-page SEO, speed, cross-browser fixes, backups, security checks and production support.</li></ul></div></article>
-<div class="job"><p class="when">2022<br>Education</p><div><h3>B.Tech, Electrical and Electronics Engineering</h3><p class="co">GVR&amp;S College of Engineering and Technology</p><p class="pts">CGPA 7.02 / 10.0. Languages: Telugu and English.</p></div></div></section>
-<section id="skills"><div class="head"><h2>Skills and tools</h2></div><div class="skills"><div class="skill"><h3>WordPress</h3><ul class="tags"><li>Custom themes</li><li>Child themes</li><li>Theme customization</li><li>Custom plugins</li><li>Plugin integration</li><li>Hooks</li><li>Shortcodes</li><li>Elementor</li><li>WPBakery</li><li>Gutenberg</li><li>WooCommerce</li></ul></div><div class="skill"><h3>Frontend</h3><ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript (ES6)</li><li>Bootstrap</li></ul></div><div class="skill"><h3>Backend (basic)</h3><ul class="tags"><li>PHP basics</li><li>SMTP form integration</li></ul></div><div class="skill"><h3>Hosting & deployment</h3><ul class="tags"><li>cPanel</li><li>Domain & DNS</li><li>SSL certificates</li><li>Website migration</li><li>Staging to live</li><li>FTP / File Manager</li><li>Backups & restore</li><li>Email setup</li></ul></div><div class="skill"><h3>SEO & performance</h3><ul class="tags"><li>On-page SEO</li><li>Yoast SEO</li><li>Google Search Console</li><li>Speed optimization</li><li>Caching</li><li>Image optimization</li></ul></div><div class="skill"><h3>Design & upkeep</h3><ul class="tags"><li>Adobe Photoshop</li><li>Canva</li><li>Responsive design</li><li>Cross-browser compatibility</li><li>Maintenance & updates</li><li>Security checks</li></ul></div></div></section>
-<section id="contact"><div class="contact"><div><h2>Let's work together</h2><p>Send me a message with the form, or reach me directly.</p>
-<p>Email<br><a href="mailto:nagalakshmipulusu@gmail.com">nagalakshmipulusu@gmail.com</a> <button type="button" class="btn copy" data-c="nagalakshmipulusu@gmail.com">Copy</button></p>
-<p>Phone<br><a href="tel:+917670843600">+91 76708 43600</a> <button type="button" class="btn copy" data-c="+917670843600">Copy</button></p><p>Hyderabad, Telangana</p></div>
-<form id="cf" action="contact.php" method="post">
-<label>Name<input id="name" name="name" required maxlength="100" autocomplete="name"></label>
-<label>Email<input id="email" name="email" type="email" required autocomplete="email"></label>
-<label class="full">Subject<input id="subject" name="subject" required maxlength="150"></label>
-<label class="full">Message<textarea id="message" name="message" rows="5" required maxlength="5000"></textarea></label>
-<label class="hp" aria-hidden="true">Website<input id="website" name="website" tabindex="-1" autocomplete="off"></label>
-<div class="full"><button class="btn solid" type="submit">Send message</button></div>
-<p id="status" class="full" role="status"></p>
-</form></div></section>
+
+<header>
+  <div class="container nav">
+    <a href="#home" class="logo">Naga<span>.</span></a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+      <p class="eyebrow">Welcome to my portfolio</p>
+      <h1>Hi, I'm <span class="gradient">Nagalakshmi</span><br>
+        Web Developer<span class="gradient">.</span>
+      </h1>
+      <p class="hero-description">
+        I build responsive, user-friendly websites and web experiences.
+        I work with <span class="typing" id="typing"></span>
+        and enjoy turning ideas into practical digital solutions.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">Explore My Work <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+
+      <div class="socials">
+        <a href="https://github.com/nagalakshmipulusu" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:YOUR_EMAIL@example.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <div class="section-heading reveal">
+      <p class="eyebrow">Get to know me</p>
+      <h2>About <span class="gradient">Me</span></h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          I'm a web developer with experience creating and maintaining
+          responsive websites using WordPress and frontend technologies.
+        </p>
+        <p>
+          My work includes WordPress website development, theme and plugin
+          customization, page building, website maintenance, SEO improvements,
+          and performance optimization.
+        </p>
+        <p>
+          I'm continuing to strengthen my PHP, JavaScript and Laravel skills
+          to build more dynamic and scalable web applications.
+        </p>
+        <a href="#contact" class="btn btn-primary">Let's Connect</a>
+      </div>
+
+      <div class="about-card reveal">
+        <h3>Personal Details</h3>
+        <div class="info-row"><span>Name</span><strong>Nagalakshmi</strong></div>
+        <div class="info-row"><span>Profession</span><strong>Web Developer</strong></div>
+        <div class="info-row"><span>Specialization</span><strong>WordPress & PHP</strong></div>
+        <div class="info-row"><span>Location</span><strong>India</strong></div>
+        <div class="info-row"><span>Availability</span><strong>Open to opportunities</strong></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container">
+    <div class="section-heading reveal">
+      <p class="eyebrow">What I work with</p>
+      <h2>My <span class="gradient">Skills</span></h2>
+      <p>Technologies and tools used in my web development work.</p>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill reveal"><i class="fa-brands fa-html5"></i><h3>HTML5</h3><p>Web Structure</p></div>
+      <div class="skill reveal"><i class="fa-brands fa-css3-alt"></i><h3>CSS3</h3><p>Responsive Design</p></div>
+      <div class="skill reveal"><i class="fa-brands fa-js"></i><h3>JavaScript</h3><p>Frontend Interactions</p></div>
+      <div class="skill reveal"><i class="fa-brands fa-php"></i><h3>PHP</h3><p>Server-side Development</p></div>
+      <div class="skill reveal"><i class="fa-brands fa-wordpress"></i><h3>WordPress</h3><p>CMS Development</p></div>
+      <div class="skill reveal"><i class="fa-solid fa-cart-shopping"></i><h3>WooCommerce</h3><p>Online Stores</p></div>
+      <div class="skill reveal"><i class="fa-solid fa-puzzle-piece"></i><h3>Theme & Plugin</h3><p>Customization</p></div>
+      <div class="skill reveal"><i class="fa-solid fa-magnifying-glass-chart"></i><h3>SEO</h3><p>Website Optimization</p></div>
+      <div class="skill reveal"><i class="fa-brands fa-elementor"></i><h3>Elementor</h3><p>Page Building</p></div>
+      <div class="skill reveal"><i class="fa-solid fa-pen-ruler"></i><h3>WPBakery</h3><p>Page Builder</p></div>
+      <div class="skill reveal"><i class="fa-solid fa-database"></i><h3>MySQL</h3><p>Database Fundamentals</p></div>
+      <div class="skill reveal"><i class="fa-brands fa-git-alt"></i><h3>Git & GitHub</h3><p>Version Control</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="container">
+    <div class="section-heading reveal">
+      <p class="eyebrow">My professional journey</p>
+      <h2>Work <span class="gradient">Experience</span></h2>
+    </div>
+
+    <div class="experience-card reveal">
+      <div class="exp-top">
+        <div>
+          <h3>Junior Web Developer</h3>
+          <p class="exp-company">Malla Reddy Vishwavidyapeeth</p>
+        </div>
+        <span class="exp-date">Current Role</span>
+      </div>
+      <ul>
+        <li>Developing and maintaining educational websites using WordPress.</li>
+        <li>Creating responsive website pages and updating website content.</li>
+        <li>Working with themes, plugins, Elementor and other page builders.</li>
+        <li>Supporting website performance, SEO and maintenance activities.</li>
+        <li>Coordinating website updates and reviewing pages across devices.</li>
+      </ul>
+    </div>
+
+    <div class="experience-card reveal">
+      <div class="exp-top">
+        <div>
+          <h3>Web Developer</h3>
+          <p class="exp-company">Bhavya Web Technologies</p>
+        </div>
+        <span class="exp-date">Previous Role</span>
+      </div>
+      <ul>
+        <li>Worked on website development and maintenance tasks.</li>
+        <li>Created and customized website layouts using web technologies.</li>
+        <li>Worked with WordPress and responsive website design.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container">
+    <div class="section-heading reveal">
+      <p class="eyebrow">Selected work</p>
+      <h2>My <span class="gradient">Projects</span></h2>
+      <p>Websites I have worked on. My contribution may vary by project.</p>
+    </div>
+
+    <div class="project-tools reveal">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="education">Education</button>
+      <button class="filter-btn" data-filter="healthcare">Healthcare</button>
+      <button class="filter-btn" data-filter="other">Other</button>
+    </div>
+
+    <div class="project-grid" id="projectGrid">
+
+      <article class="project-card reveal" data-category="education">
+        <div class="project-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+        <h3>Malla Reddy Vishwavidyapeeth</h3>
+        <p>University website and educational information platform.</p>
+        <a class="project-link" href="https://mrvv.edu.in/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+      </article>
+
+      <article class="project-card reveal" data-category="healthcare">
+        <div class="project-icon"><i class="fa-solid fa-hospital"></i></div>
+        <h3>MRIMS</h3>
+        <p>Medical institution website.</p>
+        <a class="project-link" href="https://mrims.edu.in/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+      </article>
+
+      <article class="project-card reveal" data-category="healthcare">
+        <div class="project-icon"><i class="fa-solid fa-user-doctor"></i></div>
+        <h3>MRMCW</h3>
+        <p>Medical college website for women.</p>
+        <a class="project-link" href="https://mrmcw.edu.in/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+      </article>
+
+      <article class="project-card reveal" data-category="education">
+        <div class="project-icon"><i class="fa-solid fa-tooth"></i></div>
+        <h3>MRIDS</h3>
+        <p>Dental sciences institutional website.</p>
+        <a class="project-link" href="https://mrids.edu.in/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+      </article>
+
+      <article class="project-card reveal" data-category="education">
+        <div class="project-icon"><i class="fa-solid fa-book-open"></i></div>
+        <h3>MRDCW</h3>
+        <p>College website and academic information.</p>
+        <a class="project-link" href="https://mrdcw.edu.in/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+      </article>
+
+      <article class="project-card reveal" data-category="education">
+        <div class="project-icon"><i class="fa-solid fa-prescription-bottle-medical"></i></div>
+        <h3>MRIPS</h3>
+        <p>Pharmacy education website.</p>
+        <a class="project-link" href="https://mrips.edu.in/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+      </article>
+
+      <article class="project-card reveal" data-category="education">
+        <div class="project-icon"><i class="fa-solid fa-laptop-code"></i></div>
+        <h3>MRTC</h3>
+        <p>Technical campus website.</p>
+        <a class="project-link" href="https://mrtc.edu.in/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+      </article>
+
+      <article class="project-card reveal" data-category="education">
+        <div class="project-icon"><i class="fa-solid fa-book-medical"></i></div>
+        <h3>MR College of Nursing</h3>
+        <p>Nursing education website.</p>
+        <a class="project-link" href="https://mrcon.edu.in/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+      </article>
+
+      <article class="project-card reveal" data-category="education">
+        <div class="project-icon"><i class="fa-solid fa-microscope"></i></div>
+        <h3>Directorate of Research</h3>
+        <p>Research information and academic resources.</p>
+        <a class="project-link" href="https://res.mrvv.edu.in/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+      </article>
+
+      <article class="project-card reveal" data-category="education">
+        <div class="project-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+        <h3>Centre for Doctoral Studies</h3>
+        <p>Doctoral studies and research information.</p>
+        <a class="project-link" href="https://cds.mrvv.edu.in/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+      </article>
+
+      <article class="project-card reveal" data-category="education">
+        <div class="project-icon"><i class="fa-solid fa-building-columns"></i></div>
+        <h3>Malla Reddy CRU</h3>
+        <p>Institutional website.</p>
+        <a class="project-link" href="https://mallareddycru.com/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+      </article>
+
+      <article class="project-card reveal" data-category="healthcare">
+        <div class="project-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+        <h3>Central Simulation Lab</h3>
+        <p>Medical simulation and learning facility website.</p>
+        <a class="project-link" href="https://csl.mrims.edu.in/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+      </article>
+
+      <article class="project-card reveal" data-category="healthcare">
+        <div class="project-icon"><i class="fa-solid fa-truck-medical"></i></div>
+        <h3>One Health Ambulance</h3>
+        <p>Ambulance service website.</p>
+        <a class="project-link" href="https://onehealthambulance.com/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+      </article>
+
+      <article class="project-card reveal" data-category="healthcare">
+        <div class="project-icon"><i class="fa-solid fa-hospital-user"></i></div>
+        <h3>Malla Reddy Narayana Hospital</h3>
+        <p>Multispeciality hospital website.</p>
+        <a class="project-link" href="https://mallareddynarayana.com/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+      </article>
+
+      <article class="project-card reveal" data-category="other">
+        <div class="project-icon"><i class="fa-solid fa-shirt"></i></div>
+        <h3>Cybersplash</h3>
+        <p>Fashion and design blog website.</p>
+        <a class="project-link" href="https://cybersplash.com/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="section-heading reveal">
+      <p class="eyebrow">Get in touch</p>
+      <h2>Let's Work <span class="gradient">Together</span></h2>
+      <p>Have a project or opportunity? Send me a message.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h3>Contact Information</h3>
+        <p>I'm open to discussing web development opportunities and interesting projects.</p>
+        <div class="contact-item"><i class="fa-regular fa-envelope"></i><span>YOUR_EMAIL@example.com</span></div>
+        <div class="contact-item"><i class="fa-solid fa-location-dot"></i><span>India</span></div>
+        <div class="contact-item"><i class="fa-brands fa-github"></i><a href="https://github.com/nagalakshmipulusu" target="_blank" rel="noopener noreferrer">GitHub Profile</a></div>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm">
+        <h3>Send a Message</h3>
+        <div class="form-group">
+          <input type="text" id="name" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" placeholder="Your Email" required>
+        </div>
+        <div class="form-group">
+          <input type="text" id="subject" placeholder="Subject" required>
+        </div>
+        <div class="form-group">
+          <textarea id="message" placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+        <p id="formStatus" style="color:var(--muted);font-size:12px;margin-top:12px;"></p>
+      </form>
+    </div>
+  </div>
+</section>
 </main>
-<footer class="wrap">© 2026 Nagalakshmi Pulusu</footer>
+
+<footer>
+  <div class="container">
+    <p>© <span id="year"></span> Nagalakshmi. Designed & Developed with care.</p>
+  </div>
+</footer>
+
 <script>
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const calm=matchMedia('(prefers-reduced-motion: reduce)').matches,root=document.documentElement;
-// Light / dark switch, remembered on this device
-try{const t=localStorage.getItem('theme');if(t)root.dataset.theme=t}catch(e){}
-$('#theme').onclick=()=>{const dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;root.dataset.theme=dark?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}};
-// Project filter, search and show more
-let filter='all',all=false;const items=$$('.sites li'),LIMIT=6;
-function render(animate){const q=$('#search').value.trim().toLowerCase();
- const match=items.filter(li=>(filter==='all'||li.dataset.g===filter)&&li.textContent.toLowerCase().includes(q));
- const shown=all||q?match:match.slice(0,LIMIT);
- items.forEach(li=>li.hidden=!shown.includes(li));
- $('#none').hidden=match.length>0;
- $('#more').hidden=!!q||match.length<=LIMIT;$('#more').textContent=all?'Show fewer':`Show all ${match.length} websites`;
- if(animate&&!calm)shown.forEach((li,i)=>li.animate([{opacity:0,translate:'0 14px'},{opacity:1,translate:'0 0'}],{duration:350,delay:Math.min(i,12)*35,fill:'backwards'}));}
-$$('[data-f]').forEach(b=>b.onclick=()=>{filter=b.dataset.f;all=false;$$('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b));render(true)});
-$('#search').oninput=()=>render(false);
-$('#more').onclick=()=>{all=!all;render(true);if(!all)$('#work').scrollIntoView()};
-render(false);
-// Border light that follows the pointer
-$$('.sites a').forEach(a=>a.classList.add('glow'));
-$$('.glow').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')}));
-// Reveal on scroll; content stays visible without this
-if(!calm&&'IntersectionObserver' in window){
- const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);e.target.animate([{opacity:0,translate:'0 30px'},{opacity:1,translate:'0 0'}],{duration:650,easing:'cubic-bezier(.2,.7,.2,1)'})}),{threshold:.08});
- $$('.cell,.num,.head,.job,.skill,.contact').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight)io.observe(el)});}
-// Highlight the current section in the menu
-const links=$$('nav a');
-function spy(){let cur;links.forEach(a=>{if($(a.hash).getBoundingClientRect().top<innerHeight*.4)cur=a});if(scrollY>0&&innerHeight+scrollY>=root.scrollHeight-4)cur=links[links.length-1];links.forEach(a=>a.classList.toggle('on',a===cur))}
-addEventListener('scroll',spy,{passive:true});spy();
-// Copy buttons
-$$('[data-c]').forEach(b=>b.onclick=()=>{const sel=()=>{getSelection().selectAllChildren(b.parentElement.querySelector('a'));b.textContent='Selected'};try{navigator.clipboard.writeText(b.dataset.c).then(()=>b.textContent='Copied',sel)}catch(e){sel()}});
-// Contact form, sent by contact.php over SMTP
-$('#cf').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,st=$('#status'),btn=f.querySelector('[type=submit]');btn.disabled=true;st.textContent='Sending…';
- try{const r=await fetch('contact.php',{method:'POST',body:new FormData(f)});const d=await r.json();st.textContent=d.message;if(d.ok)f.reset()}catch(err){st.textContent='Your message was not sent. Please email nagalakshmipulusu@gmail.com.'}
- btn.disabled=false});
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+  const isOpen = navLinks.classList.toggle("open");
+  menuBtn.setAttribute("aria-expanded", String(isOpen));
+  menuBtn.innerHTML = isOpen
+    ? '<i class="fa-solid fa-xmark"></i>'
+    : '<i class="fa-solid fa-bars"></i>';
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuBtn.setAttribute("aria-expanded", "false");
+    menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+  });
+});
+
+// Typing animation
+const words = ["WordPress", "PHP", "JavaScript", "Responsive Design"];
+const typingElement = document.getElementById("typing");
+let wordIndex = 0;
+let charIndex = 0;
+let deleting = false;
+
+function typeEffect() {
+  const word = words[wordIndex];
+
+  typingElement.textContent = word.substring(0, charIndex);
+
+  if (!deleting && charIndex < word.length) {
+    charIndex++;
+    setTimeout(typeEffect, 100);
+  } else if (!deleting && charIndex === word.length) {
+    deleting = true;
+    setTimeout(typeEffect, 1200);
+  } else if (deleting && charIndex > 0) {
+    charIndex--;
+    setTimeout(typeEffect, 50);
+  } else {
+    deleting = false;
+    wordIndex = (wordIndex + 1) % words.length;
+    setTimeout(typeEffect, 300);
+  }
+}
+typeEffect();
+
+// Scroll reveal
+const observer = new IntersectionObserver((entries, obs) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+      obs.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+
+// Project filtering
+const filterButtons = document.querySelectorAll(".filter-btn");
+const projects = document.querySelectorAll(".project-card");
+
+filterButtons.forEach(button => {
+  button.addEventListener("click", () => {
+    filterButtons.forEach(btn => btn.classList.remove("active"));
+    button.classList.add("active");
+
+    const filter = button.dataset.filter;
+
+    projects.forEach(project => {
+      const show = filter === "all" || project.dataset.category === filter;
+      project.style.display = show ? "flex" : "none";
+    });
+  });
+});
+
+// Contact form: opens the visitor's email application.
+// Replace this address with your real email before publishing.
+const portfolioEmail = "YOUR_EMAIL@example.com";
+
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  if (portfolioEmail === "YOUR_EMAIL@example.com") {
+    document.getElementById("formStatus").textContent =
+      "Please replace YOUR_EMAIL@example.com in the code with your email address.";
+    return;
+  }
+
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const subject = document.getElementById("subject").value.trim();
+  const message = document.getElementById("message").value.trim();
+
+  const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
+  const mailto = `mailto:${portfolioEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+  window.location.href = mailto;
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
 </script>
+
 </body>
 </html>
